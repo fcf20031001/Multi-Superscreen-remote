@@ -1,0 +1,10 @@
+downloads/
+dist_client/
+*.exe
+*.log
+*.pyc
+__pycache__/
+launcher_config.json
+.env
+*.bak
+*.tmp

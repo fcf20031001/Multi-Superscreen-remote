@@ -1,0 +1,26 @@
+{
+  "env": {},
+  "version": 2,
+  "apps": [
+    {
+      "name": "SuperScreen 1",
+      "uuid": "11111111-1111-4111-8111-111111111101",
+      "virtual-display": true,
+      "use-app-identity": true,
+      "per-client-app-identity": true,
+      "allow-client-commands": false,
+      "terminate-on-pause": true,
+      "prep-cmd": [
+        {
+          "do": "curl.exe -s --max-time 3 \"http://127.0.0.1:48995/privacy?mode=auto_on&token=__APOLLO_TOKEN__\"",
+          "undo": "curl.exe -s --max-time 3 \"http://127.0.0.1:48995/privacy?mode=auto_off&token=__APOLLO_TOKEN__\"",
+          "elevated": false
+        }
+      ]
+    },
+    {
+      "name": "Desktop",
+      "allow-client-commands": false
+    }
+  ]
+}

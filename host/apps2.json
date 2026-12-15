@@ -1,0 +1,16 @@
+{
+  "env": {},
+  "version": 2,
+  "apps": [
+    {
+      "name": "SuperScreen 2",
+      "uuid": "22222222-2222-4222-8222-222222222202",
+      "virtual-display": true,
+      "use-app-identity": true,
+      "per-client-app-identity": true,
+      "allow-client-commands": false,
+      "terminate-on-pause": true,
+      "prep-cmd": []
+    }
+  ]
+}
